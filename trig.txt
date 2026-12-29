@@ -1,0 +1,28 @@
+in SOH CAH TOA, sine is the opposite over what?
+hyptotenuse|hyp|h
+in SOH CAH TOA, cosine is adjacent over what?
+hyptotenuse|hyp|h
+in SOH CAH TOA, tangent is the opposite over what?
+adjacent|adj|a
+what is sin(90 degrees)?
+1|1.0|one
+what is cos(0 degrees)?
+1|1.0|one
+what is sin(0 degrees)?
+0|0.0|zero
+what is cos(90 degrees)?
+0|0.0|zero
+what is tan(45 degrees)?
+1|1.0|one
+what is the sum of angles in any triangle?
+180|180.0|one hundred eighty
+what is the longest side of a right triangle called?
+hyptotenuse|hyp|h
+what is the degree measure of a right angle?
+90|90.0|ninety
+what is sin(30 degrees) as a decimal?
+0.5|.5|1/2|half|one half|1 half
+if two angles in a right angle triangle are 90 and 30, what is the third?
+60|60.0|sixty
+if two angles in a right angle triangle are 90 and 45, what is the third?
+45|45.0|forty-five|forty five
