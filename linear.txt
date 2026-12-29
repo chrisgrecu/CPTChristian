@@ -1,0 +1,20 @@
+what is the slope of y = 2x + 4?
+2|2.0|two
+what is the y-intercept of y = 3x - 4?
+-4|-4.0|negative 4|minus 4|negative four|minus four
+what is the slope of y = -5x + 1?
+-5|-5.0|negative five|minus five
+what is the y-intercept of y = 7x + 9?
+9|9.0|nine
+what is the slope of a horizontal line?
+0|0.0|zero
+what is the slope of y = x?
+1|1.0|one
+solve for x: 2x = 10
+5|5.0|five
+solve for x: x - 3 = 7
+10|10.0|ten
+solve for x: 3x + 3 = 12
+3|3.0|three
+what is the y-intercept of y = -x - 6?
+-6|-6.0|negative 6|minus 6|negative six|minus six
