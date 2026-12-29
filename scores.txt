@@ -1,0 +1,1 @@
+strUsername|strChosenQuiz|dblPercent
