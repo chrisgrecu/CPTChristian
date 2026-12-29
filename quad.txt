@@ -1,0 +1,24 @@
+what is the y-intercept of y = x^2 + 5x + 6?
+6|6.0|six
+does y = -2x^2 + 4 go up or down?
+down|downward|downwards
+does y = 3x^2 - 7 open up or down?
+up|upward|upwards
+what is the vertex x-value of y = (x - 4)^2 + 1?
+4|4.0|four
+what is the vertex y-value of y = (x + 2)^2 - 5?
+-5|-5.0|negative 5|minus 5|negative five|minus five
+how many x-intercepts does y = x^2 have?
+1|1.0|one
+what is the positive root of x^2 - 9 = 0?
+3|3.0|three
+what is the positive root of x^2 - 16 = 0?
+4|4.0|four
+what is the positive root of x^2 -25 = 0?
+5|5.0|five
+what is the y-intercept of y = 2x^2 - 8?
+-8|-8.0|negative 8|minus 8|negative eight|minus eight
+what is the axis of symmetry x-value for y = (x - 7)^2?
+7|7.0|seven
+what is the minimum value of y = (x + 1)^2 + 3?
+3|3.0|three
